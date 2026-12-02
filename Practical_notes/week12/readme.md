@@ -7,4 +7,6 @@
 ### https://docs.google.com/forms/d/e/1FAIpQLSe4Ila4mgIY5Xu2mpOB4ORzN_xeFt0u6Rgkl-vlkb9tjRWJeQ/viewform
 
 ## Recorded Video Lectures
-###
+### Shareable link: https://us06web.zoom.us/rec/share/orFG920_Xe2ugWdOUMiTRWVU_tzsUcj_Ylwrso14-Okkf9c0HJ3vJsuA5drljPEP.T5FPpedrqLlmUbfv
+### Passcode: 1DKpl5j^
+
