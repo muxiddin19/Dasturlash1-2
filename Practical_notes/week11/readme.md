@@ -9,3 +9,6 @@
 ## Recorded Video Lectures
 ### Shareable link: https://us06web.zoom.us/rec/share/NSJGuiKWRytIhfBwGcgqNSNrSkjQvWZjAGKltmt4_A3Ph-ivr1aRXPC6ZGxEdhkQ.34CXBLG0iuu_sRsQ
 ### Passcode: ^Lm*dqR4
+
+### Shareable link: https://us06web.zoom.us/rec/share/5xFZ3wPVYQjtWSczUZpEqFdTGKLf2bUAZRMnNGTtb1yOIm6vhG4nPk8A3f8UrYgz.r_AyTnS5_N5esUc2
+### Passcode: ?QF4*3r#
